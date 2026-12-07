@@ -9,23 +9,26 @@ export default function DestinatieCard({ destinatie, onToggle, onDelete }) {
 
       <p className="zile">{zile} zile</p>
 
-      <button
-        type="button"
-        onClick={() => onToggle(id)}
-      >
-        {vizitat ? 'Vizitat' : 'Marchează vizitat'}
-      </button>
+      {onToggle ? (
+        <button type="button" onClick={() => onToggle(id)}>
+          {vizitat ? 'Vizitat' : 'Marchează vizitat'}
+        </button>
+      ) : (
+        <p className="zile">{vizitat ? 'Vizitat' : 'Nevizitat'}</p>
+      )}
 
-      <button
-        type="button"
-        onClick={() => onDelete(id)}
-        style={{
-          marginTop: '0.5rem',
-          background: '#dc2626'
-        }}
-      >
-        Șterge
-      </button>
+      {onDelete && (
+        <button
+          type="button"
+          onClick={() => onDelete(id)}
+          style={{
+            marginTop: '0.5rem',
+            background: '#dc2626'
+          }}
+        >
+          Șterge
+        </button>
+      )}
     </article>
   )
 }

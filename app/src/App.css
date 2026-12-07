@@ -82,3 +82,155 @@ button {
 .card.vizitat button {
   background: #16a34a;
 }
+
+/* ===== LABORATORUL 4 ===== */
+
+/* Formular */
+.formular {
+  align-items: flex-start;
+}
+
+.camp {
+  flex: 1;
+  min-width: 0;
+}
+
+.camp input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Starea de incarcare */
+.stare {
+  padding: 1rem;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+/* Starea de eroare */
+.stare.eroare {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+/* Campuri invalide */
+.formular input.invalid {
+  border-color: #dc2626;
+  background: #fff1f2;
+}
+
+/* Mesaje de validare */
+.eroare-camp {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: #dc2626;
+}
+
+/* Buton dezactivat */
+button:disabled {
+  background: #a5a0bb;
+  cursor: not-allowed;
+}
+
+/* Campul de cautare */
+.cautare {
+  margin-bottom: 1.2rem;
+}
+
+.cautare input {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+}
+
+/* Lista fara rezultate */
+.gol {
+  padding: 1.5rem;
+  border: 1px dashed #9ca3af;
+  border-radius: 8px;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* ===== EXERCITIUL 4 - PANOU STATISTICI ===== */
+
+.panou {
+  margin-bottom: 1.4rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d8dbe0;
+  border-radius: 10;
+}
+
+.panou h2 {
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+.panou label {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.panou input {
+  width: 70px;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.panou ul {
+  margin: 0.7rem 0 0 0;
+  padding-left: 1.1rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.panou h2 {
+  margin: 0;
+}
+
+/* Cont și autentificare */
+.autentificare {
+  max-width: 25rem;
+  margin-top: 1rem;
+}
+
+.actiuni-cont,
+.bara-cont {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.bara-cont {
+  justify-content: space-between;
+  margin: 0.8rem 0 1.2rem;
+  overflow-wrap: anywhere;
+}
+
+.autentificare .actiuni-cont button {
+  flex: 1;
+  width: auto;
+  margin-top: 0;
+}
+
+.autentificare button[aria-pressed="false"]:not(:disabled),
+.autentificare .actiune-vizitator:not(:disabled) {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.formular-cont {
+  display: grid;
+  margin: 1rem 0;
+}
+
+.formular-cont input {
+  display: block;
+  margin-top: 0.25rem;
+}
